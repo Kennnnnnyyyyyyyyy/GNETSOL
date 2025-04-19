@@ -9,7 +9,6 @@ export default function AIAsAServicePage() {
   return (
     <>
       <ExitPopup />
-
       <section className="bg-white text-gray-900 px-6 md:px-20 py-16 font-sans">
         {/* Funnel Headline */}
         <div className="text-center max-w-4xl mx-auto mb-10 min-h-[6rem]">

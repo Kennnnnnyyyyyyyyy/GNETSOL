@@ -77,7 +77,6 @@ const services = [
   },
 ];
 
-
 // Chunking helper
 function chunkArray<T>(arr: T[], size: number): T[][] {
   const chunks: T[][] = [];
@@ -91,9 +90,9 @@ export default function ServicesPage() {
   const rows = chunkArray(services, 3);
 
   return (
-    <section className="bg-white text-gray-800 py-20 px-6 md:px-20">
+    <section className="bg-white dark:bg-[#0d1117] text-gray-800 dark:text-gray-200 py-20 px-6 md:px-20">
       <h1 className="text-4xl font-bold mb-4 text-center">Our Services</h1>
-      <p className="max-w-3xl mx-auto text-center text-lg text-gray-600 mb-12">
+      <p className="max-w-3xl mx-auto text-center text-lg text-gray-600 dark:text-gray-400 mb-12">
         We provide industry-leading IT services designed to help businesses transform, scale,
         and thrive. From hardware and infrastructure to AI, cloud, and cybersecurity — we’ve got you covered.
       </p>
@@ -108,20 +107,21 @@ export default function ServicesPage() {
           >
             {row.map((service, index) => (
               <Link
-                key={index}
-                href={service.href}
-                className="bg-gray-50 p-6 rounded-lg shadow-md max-w-[350px] mx-auto hover:shadow-lg transition-transform hover:-translate-y-1"
-              >
-                <Image
-                  src={service.src}
-                  alt={service.alt}
-                  width={256}
-                  height={256}
-                  className="mx-auto mb-4"
-                />
-                <h3 className="text-xl font-semibold mb-2">{service.title}</h3>
-                <p className="text-gray-600">{service.description}</p>
-              </Link>
+              key={index}
+              href={service.href}
+              className="bg-white text-gray-800 dark:bg-gray-800 dark:text-gray-200 p-6 rounded-lg shadow-md max-w-[350px] mx-auto hover:shadow-lg transition-transform hover:-translate-y-1"
+            >
+              <Image
+                src={service.src}
+                alt={service.alt}
+                width={256}
+                height={256}
+                className="mx-auto mb-4 transition-transform hover:scale-105"
+              />
+              <h3 className="text-xl font-semibold mb-2">{service.title}</h3>
+              <p className="text-gray-700 dark:text-gray-400">{service.description}</p>
+            </Link>
+            
             ))}
           </div>
         ))}

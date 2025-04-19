@@ -26,12 +26,28 @@ export const metadata: Metadata = {
 // Root Layout
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-white text-gray-900`}>
+<html lang="en" className="dark">
+
+      <head>
+        {/* Auto-detect dark mode based on system settings */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.classList.add('dark');
+              } else {
+                document.documentElement.classList.remove('dark');
+              }
+            `,
+          }}
+        />
+      </head>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        style={{ backgroundColor: "var(--background)", color: "var(--foreground)" }}
+      >
         <Navbar />
         <PageWrapper>{children}</PageWrapper>
         <Footer />
@@ -43,19 +59,27 @@ export default function RootLayout({
 // Footer Component
 function Footer() {
   return (
-    <footer className="bg-gray-100 text-gray-700 text-sm border-t mt-16">
+    <footer className="bg-[var(--background)] text-[var(--foreground)] dark:text-white text-sm border-t border-gray-800 mt-16">
       <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {/* Column 1: Solutions */}
         <div>
           <h4 className="font-semibold text-base mb-3">Solutions</h4>
           <ul className="space-y-2">
-            <li><Link href="/services/ai-as-a-service" className="hover:underline">AI as a Service</Link></li>
-            <li><Link href="/services/cloud-integration" className="hover:underline">Cloud Integration</Link></li>
-            <li><Link href="/services/cybersecurity" className="hover:underline">Cybersecurity</Link></li>
-            <li><Link href="/services/it-consulting" className="hover:underline">IT Consulting</Link></li>
-            <li><Link href="/services/amc-support" className="hover:underline">AMC & Support</Link></li>
-            <li><Link href="/services/av-installation" className="hover:underline">Audio Visual Installation</Link></li>
-            <li><Link href="/services/av-installation" className="hover:underline">Digital Marketing</Link></li>
+            {[
+              { label: "AI as a Service", path: "/services/ai-as-a-service" },
+              { label: "Cloud Integration", path: "/services/cloud-integration" },
+              { label: "Cybersecurity", path: "/services/cybersecurity" },
+              { label: "IT Consulting", path: "/services/it-consulting" },
+              { label: "AMC & Support", path: "/services/amc-support" },
+              { label: "Audio Visual Installation", path: "/services/av-installation" },
+              { label: "Digital Marketing", path: "/services/digital-marketing" },
+            ].map(({ label, path }) => (
+              <li key={path}>
+                <Link href={path} className="hover:underline dark:text-gray-300">
+                  {label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
@@ -63,12 +87,20 @@ function Footer() {
         <div>
           <h4 className="font-semibold text-base mb-3">Company</h4>
           <ul className="space-y-2">
-            <li><Link href="/about" className="hover:underline">About Us</Link></li>
-            <li><Link href="/contact" className="hover:underline">Contact</Link></li>
-            <li><Link href="/careers" className="hover:underline">Careers</Link></li>
-            <li><Link href="/privacy-policy" className="hover:underline">Privacy Policy</Link></li>
-            <li><Link href="/terms-of-use" className="hover:underline">Terms of Use</Link></li>
-            <li><Link href="/faqs" className="hover:underline">FAQs</Link></li>
+            {[
+              { label: "About Us", path: "/about" },
+              { label: "Contact", path: "/contact" },
+              { label: "Careers", path: "/careers" },
+              { label: "Privacy Policy", path: "/privacy-policy" },
+              { label: "Terms of Use", path: "/terms-of-use" },
+              { label: "FAQs", path: "/faqs" },
+            ].map(({ label, path }) => (
+              <li key={path}>
+                <Link href={path} className="hover:underline dark:text-gray-300">
+                  {label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
@@ -76,35 +108,57 @@ function Footer() {
         <div>
           <h4 className="font-semibold text-base mb-3">Industries</h4>
           <ul className="space-y-2">
-            <li><Link href="/industries/retail" className="hover:underline">Retail</Link></li>
-            <li><Link href="/industries/healthcare" className="hover:underline">Healthcare</Link></li>
-            <li><Link href="/industries/manufacturing" className="hover:underline">Manufacturing</Link></li>
-            <li><Link href="/industries/finance" className="hover:underline">Finance</Link></li>
-            <li><Link href="/industries/government" className="hover:underline">Government</Link></li>
+            {[
+              { label: "Retail", path: "/industries/retail" },
+              { label: "Healthcare", path: "/industries/healthcare" },
+              { label: "Manufacturing", path: "/industries/manufacturing" },
+              { label: "Finance", path: "/industries/finance" },
+              { label: "Government", path: "/industries/government" },
+            ].map(({ label, path }) => (
+              <li key={path}>
+                <Link href={path} className="hover:underline dark:text-gray-300">
+                  {label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
         {/* Column 4: Contact */}
         <div>
           <h4 className="font-semibold text-base mb-3">Contact</h4>
-          <ul className="space-y-2">
+          <ul className="space-y-2 dark:text-gray-300">
             <li>Perth, Western Australia</li>
-            <li><a href="tel:+61402011504" className="hover:underline">+61 402 011 504</a></li>
-            <li><a href="mailto:contact@instanttech2you.com.au" className="hover:underline">contact@instanttech2you.com.au</a></li>
+            <li>
+              <a href="tel:+61402011504" className="hover:underline">
+                +61 402 011 504
+              </a>
+            </li>
+            <li>
+              <a href="mailto:contact@instanttech2you.com.au" className="hover:underline">
+                contact@instanttech2you.com.au
+              </a>
+            </li>
           </ul>
         </div>
       </div>
 
       {/* Bottom Footer */}
-      <div className="border-t border-gray-200 py-4 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-xs">
-          <div className="text-gray-600 mb-2 sm:mb-0">
+      <div className="border-t border-[color:var(--foreground)]/10 py-4 px-6">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-xs text-[var(--foreground)]/80 dark:text-gray-400">
+          <div className="mb-2 sm:mb-0">
             © {new Date().getFullYear()} Instant Tech 2 You. All rights reserved.
           </div>
-          <div className="flex gap-4 text-gray-500">
-            <Link href="/privacy-policy" className="hover:text-blue-900 hover:underline">Privacy</Link>
-            <Link href="/terms-of-use" className="hover:text-blue-900 hover:underline">Terms</Link>
-            <Link href="/sitemap" className="hover:text-blue-900 hover:underline">Sitemap</Link>
+          <div className="flex gap-4">
+            <Link href="/privacy-policy" className="hover:text-blue-500 hover:underline">
+              Privacy
+            </Link>
+            <Link href="/terms-of-use" className="hover:text-blue-500 hover:underline">
+              Terms
+            </Link>
+            <Link href="/sitemap" className="hover:text-blue-500 hover:underline">
+              Sitemap
+            </Link>
           </div>
         </div>
       </div>

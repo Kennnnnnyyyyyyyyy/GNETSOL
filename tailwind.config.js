@@ -1,14 +1,17 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+const config = {
+  darkMode: "class",
   content: [
-    "./src/**/*.{js,ts,jsx,tsx,mdx}", // All files inside your /src
-    "./app/**/*.{js,ts,jsx,tsx,mdx}", // If you're using /app directory (App Router)
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}", // If you're using /pages
-    "./components/**/*.{js,ts,jsx,tsx,mdx}", // If you have a /components folder
-    "./public/**/*.html" // Optional if you have static HTML
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./public/**/*.html",
   ],
   theme: {
     extend: {},
   },
   plugins: [],
-}
+};
+
+export default config;

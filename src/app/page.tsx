@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-// Features array with links added
 const features = [
   {
     src: "/assets/it_services.png",
@@ -24,14 +23,14 @@ const features = [
     alt: "Web & Cloud Solutions",
     title: "Web & Cloud Solutions",
     description: "Build scalable apps and migrate to the cloud with zero downtime.",
-    link: "/services/web-cloud",
+    link: "/services/cloud-integration",
   },
   {
     src: "/assets/tv_installation.png",
     alt: "Audio Visual Installation",
     title: "Audio Visual Installation",
     description: "Professional wall-mounted TV setups and smart AV integration.",
-    link: "/services/audio-visual-installation",
+    link: "/services/av-installation",
   },
   {
     src: "/assets/digital_marketing.png",
@@ -42,78 +41,86 @@ const features = [
   },
 ];
 
-// Helper to group tiles into rows
 function chunkArray<T>(arr: T[], size: number): T[][] {
-  const chunks: T[][] = [];
+  const result: T[][] = [];
   for (let i = 0; i < arr.length; i += size) {
-    chunks.push(arr.slice(i, i + size));
+    result.push(arr.slice(i, i + size));
   }
-  return chunks;
+  return result;
 }
 
 export default function HomePage() {
   const rows = chunkArray(features, 3);
 
   return (
-    <section className="bg-white text-gray-800 w-full">
+    <main className="min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">
       {/* Hero Section */}
-      <div className="w-full flex flex-col-reverse md:flex-row items-center justify-between px-6 md:px-20 py-20 gap-12">
-        <div className="flex-1 text-center md:text-left">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Empowering Businesses with Reliable IT Solutions
-          </h1>
-          <p className="text-lg md:text-xl text-gray-600 mb-8">
-            Instant Tech 2 You is your trusted partner for web development,
-            cloud infrastructure, cybersecurity, and tech consulting.
-          </p>
-          <a
-            href="/services"
-            className="inline-block bg-blue-900 text-white px-6 py-3 rounded-md hover:bg-white hover:text-blue-900 border border-blue-900 transition"
-          >
-            Explore Our Services
-          </a>
-        </div>
+      <section className="container mx-auto px-6 md:px-20 py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
+      <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+          <div className="flex-1 text-center md:text-left">
+          <h1 className="text-4xl md:text-5xl font-extrabold mb-4 text-gray-900 dark:text-white leading-tight">
+          Empowering Businesses with <br className="hidden md:block" /> Reliable IT Solutions
+            </h1>
+            <p className="text-lg md:text-xl text-gray-700 dark:text-gray-300 mb-8 max-w-2xl mx-auto md:mx-0">
+              Instant Tech 2 You is your trusted partner for web development, cloud infrastructure, cybersecurity, and tech consulting.
+            </p>
+            <Link
+              href="/services"
+              className="inline-block bg-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-800 text-white font-semibold px-6 py-3 rounded-md transition-colors duration-200"
+            >
+              Explore Our Services
+            </Link>
+          </div>
 
-        <div className="flex-1">
-          <Image
-            src="/assets/hero.png"
-            alt="IT Professional at Work"
-            width={600}
-            height={400}
-            className="rounded-lg shadow-md mx-auto"
-          />
+          <div className="flex-1">
+            <Image
+              src="/assets/hero.png"
+              alt="IT Professional at Work"
+              width={600}
+              height={400}
+              className="rounded-lg shadow-md mx-auto"
+              priority
+            />
+          </div>
         </div>
-      </div>
+      </section>
 
       {/* Features Section */}
-      <div className="bg-gray-100 py-16 px-6 md:px-20">
-        {rows.map((row, idx) => (
-          <div
-            key={idx}
-            className={`grid gap-10 mb-12 grid-cols-1 sm:grid-cols-2 md:grid-cols-${row.length} ${
-              row.length < 3 ? "justify-center" : ""
-            } text-center`}
-          >
-            {row.map((feature, index) => (
-              <Link
-                key={index}
-                href={feature.link}
-                className="hover:shadow-xl transition rounded-lg p-4"
-              >
-                <Image
-                  src={feature.src}
-                  alt={feature.alt}
-                  width={256}
-                  height={256}
-                  className="mx-auto mb-4 transition-transform hover:scale-105 duration-300"
-                />
-                <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-                <p className="text-gray-600">{feature.description}</p>
-              </Link>
-            ))}
-          </div>
-        ))}
-      </div>
-    </section>
+      <section className="container mx-auto px-6 md:px-20 py-16 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
+        <div className="space-y-12">
+          {rows.map((row, idx) => (
+            <div
+              key={idx}
+              className={`grid gap-8 ${row.length === 1 ? 'grid-cols-1 max-w-md mx-auto' : ''} ${row.length === 2 ? 'grid-cols-1 sm:grid-cols-2' : ''} ${row.length >= 3 ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3' : ''}`}
+            >
+              {row.map((feature, index) => (
+                <Link
+                  key={index}
+                  href={feature.link}
+                  className="group block bg-gray-50 dark:bg-gray-700 rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300"                >
+                  <div className="flex flex-col items-center text-center">
+                    <div className="mb-4 p-2 bg-gray-100 dark:bg-gray-600 rounded-lg">
+                      <Image
+                        src={feature.src}
+                        alt={feature.alt}
+                        width={120}
+                        height={120}
+                        className="transition-transform group-hover:scale-105 duration-300"
+                      />
+                    </div>
+                    <h3 className="text-xl font-bold mb-2 text-gray-900 dark:text-white">
+                      {feature.title}
+                    </h3>
+                    <p className="text-gray-600 dark:text-gray-300">
+                      {feature.description}
+                    </p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          ))}
+        </div>
+      </section>
+    </main>
   );
 }
