@@ -68,9 +68,8 @@ export default function ContactPage() {
           <div className="bg-white/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200">
             <h2 className="text-xl font-semibold mb-2">Address</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
-              30 Turnstone Street<br />
-              Alkimos Beach, Western Australia<br />
-              6038
+
+              Perth, Western Australia<br />
             </p>
 
             <h2 className="text-xl font-semibold mt-6 mb-2">Phone</h2>
