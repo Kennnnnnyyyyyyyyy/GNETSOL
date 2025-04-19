@@ -33,7 +33,7 @@ export default function HealthcarePage() {
             Transforming Healthcare Through Technology
           </h1>
           <p className="text-xl text-gray-600">
-            How we helped healthcare providers enhance patient care, streamline workflows, and protect sensitive data.
+            How we helped healthcare providers enhance patient care, streamline workflows, and protect sensitive data .
           </p>
         </header>
       </FadeInWhenVisible>
