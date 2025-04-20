@@ -55,9 +55,13 @@ export default function Navbar() {
     <nav className="bg-blue-900 text-white px-6 py-4 shadow-md fixed w-full z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="text-3xl font-extrabold tracking-wide">
-          Instant Tech 2 You
-        </Link>
+        <Link
+  href="/"
+  className="text-xl md:text-3xl font-extrabold tracking-wide whitespace-normal break-words leading-tight max-w-[60%] sm:max-w-none"
+>
+  Instant Tech 2 You
+</Link>
+
 
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-6">
