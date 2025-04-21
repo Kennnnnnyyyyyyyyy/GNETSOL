@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Instant Tech 2 You - IT Services",
+  title: "G-Net Solutions",
   description: "Delivering fast and reliable IT support & tech services.",
 };
 

@@ -59,7 +59,7 @@ export default function Navbar() {
   href="/"
   className="text-xl md:text-3xl font-extrabold tracking-wide whitespace-normal break-words leading-tight max-w-[60%] sm:max-w-none"
 >
-  Instant Tech 2 You
+  G-Net Solutions
 </Link>
 
 

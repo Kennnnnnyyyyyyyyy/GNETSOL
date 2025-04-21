@@ -62,7 +62,7 @@ export default function HomePage() {
           Empowering Businesses with <br className="hidden md:block" /> Reliable IT Solutions
             </h1>
             <p className="text-lg md:text-xl text-gray-700 dark:text-gray-300 mb-8 max-w-2xl mx-auto md:mx-0">
-              Instant Tech 2 You is your trusted partner for web development, cloud infrastructure, cybersecurity, and tech consulting.
+              G Net Sol, You is your trusted partner for web development, cloud infrastructure, cybersecurity, and tech consulting.
             </p>
             <Link
               href="/services"
