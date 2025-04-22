@@ -5,11 +5,11 @@ import Link from "next/link";
 
 const features = [
   {
-    src: "/assets/it_services.png",
-    alt: "IT Consulting",
-    title: "IT Consulting",
-    description: "Get expert advice to streamline your infrastructure and scale your tech.",
-    link: "/services/it-consulting",
+    src: "/assets/agent-ai.png",
+    alt: "AI as a Service",
+    title: "AI as a Service",
+    description: "Leverage cutting-edge AI tools to automate, analyze, and scale your operations.",
+    link: "/services/ai-as-a-service",
   },
   {
     src: "/assets/cyber_security.png",
@@ -19,18 +19,11 @@ const features = [
     link: "/services/cybersecurity",
   },
   {
-    src: "/assets/web_cloud.png",
-    alt: "Web & Cloud Solutions",
-    title: "Web & Cloud Solutions",
-    description: "Build scalable apps and migrate to the cloud with zero downtime.",
-    link: "/services/cloud-integration",
-  },
-  {
-    src: "/assets/tv_installation.png",
-    alt: "Audio Visual Installation",
-    title: "Audio Visual Installation",
-    description: "Professional wall-mounted TV setups and smart AV integration.",
-    link: "/services/av-installation",
+    src: "/assets/web-mobile-development.png",
+    alt: "Web & Mobile Development",
+    title: "Web & Mobile Development",
+    description: "Create seamless experiences across web and mobile with our expert development team.",
+    link: "/services/web-mobile-development",
   },
   {
     src: "/assets/digital_marketing.png",
@@ -40,6 +33,7 @@ const features = [
     link: "/services/digital-marketing",
   },
 ];
+
 
 function chunkArray<T>(arr: T[], size: number): T[][] {
   const result: T[][] = [];

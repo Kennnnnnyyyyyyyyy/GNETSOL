@@ -68,19 +68,19 @@ export default function ContactPage() {
           <div className="bg-white/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200">
             <h2 className="text-xl font-semibold mb-2">Address</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
-
-              Perth, Western Australia<br />
+              No: 19, Shanthi Rd, Bheemanna Garden,<br />
+              Shanti Nagar, Bengaluru, Karnataka 560027
             </p>
 
             <h2 className="text-xl font-semibold mt-6 mb-2">Phone</h2>
-            <p className="text-blue-800 font-medium mb-2">+61 402 011 504</p>
+            <p className="text-blue-800 font-medium mb-2">+91 9341321212</p>
 
             <h2 className="text-xl font-semibold mt-6 mb-2">Email</h2>
-            <p className="text-blue-800 font-medium mb-6">contact@instanttech2you.com.au</p>
+            <p className="text-blue-800 font-medium mb-6">contact@gnetsol.com</p>
 
             <iframe
               title="Google Map"
-              src="https://www.google.com/maps?q=30+Turnstone+Street,+Alkimos+Beach,+Western+Australia+6038&output=embed"
+              src="https://www.google.com/maps?q=No+19,+Shanthi+Rd,+Bheemanna+Garden,+Shanti+Nagar,+Bengaluru,+Karnataka+560027&output=embed"
               width="100%"
               height="300"
               className="rounded-lg border"

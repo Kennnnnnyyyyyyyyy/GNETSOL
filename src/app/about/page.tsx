@@ -7,7 +7,7 @@ export default function AboutPage() {
       <h1 className="text-4xl font-bold mb-4 text-center">About Us</h1>
       <p className="max-w-3xl mx-auto text-center text-lg text-gray-600 dark:text-gray-400 mb-12">
         Instant Tech 2 You is a next-generation IT and technology company
-        headquartered in <strong>Perth, Western Australia</strong> with a branch office in <strong>Noida, India</strong>.
+        headquartered in <strong>Bengaluru, Karnataka</strong> with a branch office in <strong>Noida, Uttar Pradesh</strong>.
         We have over <strong>25 years of experience</strong> in the hardware industry and 
         <strong> 5 years of expertise</strong> in delivering cutting-edge <strong>AI as a Service (AIaaS)</strong> solutions
         to clients globally.
@@ -54,7 +54,7 @@ export default function AboutPage() {
         </div>
         <div className="bg-blue-50 dark:bg-gray-800 p-6 rounded-lg shadow-sm">
           <h3 className="text-xl font-bold text-blue-900 dark:text-blue-400 mb-2">Global Reach</h3>
-          <p className="text-gray-600 dark:text-gray-400">With Offices in Perth & Noida</p>
+          <p className="text-gray-600 dark:text-gray-400">With Offices in Bengaluru & Noida</p>
         </div>
       </div>
     </section>

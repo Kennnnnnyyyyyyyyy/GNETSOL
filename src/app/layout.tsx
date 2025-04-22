@@ -65,7 +65,7 @@ function Footer() {
               { label: "AI as a Service", path: "/services/ai-as-a-service" },
               { label: "Cloud Integration", path: "/services/cloud-integration" },
               { label: "Cybersecurity", path: "/services/cybersecurity" },
-              { label: "IT Consulting", path: "/services/it-consulting" },
+              { label: "Web and Mobile Development", path: "/services/web-mobile-development" },
               { label: "AMC & Support", path: "/services/amc-support" },
               { label: "Audio Visual Installation", path: "/services/av-installation" },
               { label: "Digital Marketing", path: "/services/digital-marketing" },
@@ -121,15 +121,15 @@ function Footer() {
         <div>
           <h4 className="font-semibold text-base mb-3">Contact</h4>
           <ul className="space-y-2 dark:text-gray-300">
-            <li>Perth, Western Australia</li>
+            <li>Bengaluru Karnataka</li>
             <li>
               <a href="tel:+61402011504" className="hover:underline">
-                +61 402 011 504
+                +91 99999 99999
               </a>
             </li>
             <li>
               <a href="mailto:contact@instanttech2you.com.au" className="hover:underline">
-                contact@instanttech2you.com.au
+                contact@gnetsol.com
               </a>
             </li>
           </ul>

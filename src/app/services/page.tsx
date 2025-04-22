@@ -12,14 +12,6 @@ const services = [
     href: "/services/ai-as-a-service",
   },
   {
-    src: "/assets/golf-cart-icon.png",
-    alt: "Golf Cart Sales & Service",
-    title: "Golf Cart Sales & Service",
-    description:
-      "Golf Carts — Sales, Repairs, Service Maintenance & Customisation Upgrades.",
-    href: "/services/golf-cart-repair",
-  },
-  {
     src: "/assets/hardware-icon.png",
     alt: "Hardware Solutions",
     title: "Hardware Solutions",
@@ -44,12 +36,12 @@ const services = [
     href: "/services/cybersecurity",
   },
   {
-    src: "/assets/consulting-icon.png",
-    alt: "IT Consulting",
-    title: "IT Consulting",
+    src: "/assets/web-mobile-development.png",
+    alt: "Web and Mobile Development",
+    title: "Web and Mobile Development",
     description:
-      "Strategy, scaling, infrastructure planning — we guide you through every phase of your IT journey.",
-    href: "/services/it-consulting",
+      "Strategy, scaling, infrastructure planning — we guide you through every phase of your journey.",
+    href: "/services/web-mobile-development",
   },
   {
     src: "/assets/support-icon.png",
@@ -59,14 +51,7 @@ const services = [
       "Keep your systems running with our annual maintenance contracts and 24/7 tech support.",
     href: "/services/amc-support",
   },
-  {
-    src: "/assets/tv_installation.png",
-    alt: "Audio Visual Installation",
-    title: "Audio Visual Installation",
-    description:
-      "Professional wall-mounted TV setups and smart AV integration.",
-    href: "/services/av-installation",
-  },
+  
   {
     src: "/assets/digital_marketing.png",
     alt: "Digital Marketing",

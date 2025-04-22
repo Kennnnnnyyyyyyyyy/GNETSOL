@@ -13,7 +13,7 @@ export default function CybersecurityPage() {
         {/* Headline */}
         <div className="text-center max-w-4xl mx-auto mb-10 min-h-[6rem]">
           <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-black font-mono tracking-tight mb-4">
-            Elite Cybersecurity Services by the Australia&apos;s Top Ethical Hacker
+            Elite Cybersecurity Services by the India&apos;s Top Ethical Hacker
           </h1>
           <p className="text-lg md:text-xl font-medium text-gray-700 mt-2">
             Defense beyond firewalls — experience ethical hacking, advanced threat intelligence,

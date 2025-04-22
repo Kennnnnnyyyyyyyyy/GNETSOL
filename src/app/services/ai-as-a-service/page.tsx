@@ -58,7 +58,7 @@ export default function AIAsAServicePage() {
           {[
             {
               title: "📞 Speaks Like a Local",
-              desc: "Voice bots with Aussie accent and casual tone — your customers feel right at home.",
+              desc: "Voice bots with local accent and casual tone — your customers feel right at home.",
             },
             {
               title: "💬 Answers Customer Queries",
@@ -88,10 +88,10 @@ export default function AIAsAServicePage() {
         {/* Trust Section */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-2xl font-bold text-blue-900 mb-2">
-            Trusted by Local Businesses Across Australia
+            Trusted by Local Businesses Across India
           </h2>
           <p className="text-lg text-gray-700 font-medium">
-            Salons in Sydney, cafés in Perth, physios in Melbourne — Aussie owners are upgrading with AI to cut costs and improve service.
+            Salons in Bengaluru, cafés in Delhi, physios in Mumbai — everyone is upgrading with AI to cut costs and improve service.
           </p>
         </div>
 
