@@ -1,7 +1,7 @@
 "use client";
 
 import ExitPopup from "@/app/components/ExitPopup";
-import Typewriter from "@/app/components/Typewriter"; // Reusable typewriter component
+import Typewriter from "@/app/components/Typewriter";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -9,28 +9,26 @@ export default function AIAsAServicePage() {
   return (
     <>
       <ExitPopup />
-      <section className="bg-white text-gray-900 px-6 md:px-20 py-16 font-sans">
+      <section className="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 px-6 md:px-20 py-16 font-sans">
         {/* Funnel Headline */}
         <div className="text-center max-w-4xl mx-auto mb-10 min-h-[6rem]">
-        <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-black font-mono tracking-tight mb-4">
-  <span className="inline-block">
-    <Typewriter
-      words={[
-        "Meet Your AI Front Desk",
-        "Trained Once. Works 24/7.",
-        "Book. Answer. Convert — Automatically.",
-        "AI That Talks Like Your Team",
-        "Built for Aussie Businesses",
-      ]}
-      typingSpeed={60}
-      deletingSpeed={null}
-      delayBetween={2500}
-      className=""
-    />
-  </span>
-  <span className="blinking-cursor">█</span>
-</h1>
-          <p className="text-lg md:text-xl font-medium text-gray-700 mt-2">
+          <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-black dark:text-white font-mono tracking-tight mb-4">
+            <span className="inline-block">
+              <Typewriter
+                words={[
+                  "Meet Your AI Front Desk",
+                  "Trained Once. Works 24/7.",
+                  "Book. Answer. Convert — Automatically.",
+                  "AI That Talks Like Your Team",
+                  "Built for Aussie Businesses",
+                ]}
+                typingSpeed={60}
+                delayBetween={2500}
+              />
+            </span>
+            <span className="blinking-cursor">█</span>
+          </h1>
+          <p className="text-lg md:text-xl font-medium text-gray-700 dark:text-gray-300 mt-2">
             From local cafés to clinics and tradies — discover how this smart tool handles customer service 24/7
           </p>
         </div>
@@ -47,10 +45,10 @@ export default function AIAsAServicePage() {
         </div>
 
         {/* Hook Section */}
-        <div className="text-center text-xl text-gray-800 font-semibold max-w-3xl mx-auto leading-relaxed mb-12">
+        <div className="text-center text-xl text-gray-800 dark:text-gray-300 font-semibold max-w-3xl mx-auto leading-relaxed mb-12">
           You don’t need to hire more staff to handle enquiries.
           <br />
-          <span className="text-blue-900">Let an AI Agent do the talking — day or night.</span>
+          <span className="text-blue-900 dark:text-blue-300">Let an AI Agent do the talking — day or night.</span>
         </div>
 
         {/* Benefits Section */}
@@ -75,10 +73,10 @@ export default function AIAsAServicePage() {
           ].map((item, i) => (
             <div
               key={i}
-              className="bg-blue-50 p-6 rounded-xl shadow-md border border-blue-100 text-left"
+              className="bg-blue-50 dark:bg-gray-800 p-6 rounded-xl shadow-md border border-blue-100 dark:border-gray-700 text-left"
             >
-              <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
-              <p className="text-gray-700 leading-relaxed text-base font-medium">
+              <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">{item.title}</h3>
+              <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-base font-medium">
                 {item.desc}
               </p>
             </div>
@@ -87,16 +85,16 @@ export default function AIAsAServicePage() {
 
         {/* Trust Section */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-2xl font-bold text-blue-900 mb-2">
+          <h2 className="text-2xl font-bold text-blue-900 dark:text-blue-300 mb-2">
             Trusted by Local Businesses Across India
           </h2>
-          <p className="text-lg text-gray-700 font-medium">
+          <p className="text-lg text-gray-700 dark:text-gray-300 font-medium">
             Salons in Bengaluru, cafés in Delhi, physios in Mumbai — everyone is upgrading with AI to cut costs and improve service.
           </p>
         </div>
 
         {/* CTA Section */}
-        <div className="bg-blue-900 text-white text-center py-12 px-8 rounded-2xl max-w-3xl mx-auto shadow-xl space-y-6">
+        <div className="bg-blue-900 dark:bg-blue-800 text-white text-center py-12 px-8 rounded-2xl max-w-3xl mx-auto shadow-xl space-y-6">
           <h2 className="text-3xl font-extrabold">Let Your Business Talk to Customers — 24/7</h2>
           <p className="text-lg font-medium">
             Start with a chatbot or go full voice. We&apos;ll train it for your business — no tech jargon, no fuss.
@@ -110,8 +108,8 @@ export default function AIAsAServicePage() {
         </div>
 
         {/* Reassurance */}
-        <p className="text-center text-sm text-gray-500 mt-6">
-          ✅ 100% Aussie-based support. No credit card required. Just results.
+        <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-6">
+          ✅ 100% India-based support. No credit card required. Just results.
         </p>
       </section>
     </>

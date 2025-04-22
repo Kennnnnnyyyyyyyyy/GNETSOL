@@ -46,7 +46,7 @@ export default function FAQsPage() {
     {
       question: "Where are you located?",
       answer:
-        "Our headquarters is in Perth, WA, Australia, but we serve clients across the globe remotely.",
+        "Our headquarters is in Bengaluru, KA, India, branch office in Noida, Uttar Pradesh, but we serve clients across the globe remotely.",
     },
     {
       question: "How do I get a quote for my project?",

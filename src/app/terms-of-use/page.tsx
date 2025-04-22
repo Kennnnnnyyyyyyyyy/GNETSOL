@@ -55,7 +55,7 @@ export default function TermsOfUsePage() {
         <section className="mb-10">
           <h2 className="text-2xl font-semibold mb-2 text-gray-800">3. Intellectual Property</h2>
           <p>
-            All content, trademarks, and code are the intellectual property of G Net Solutions Pvt. Ltd. or its licensors. You may not copy, modify, or distribute our content without permission.
+            All content, trademarks, and code are the intellectual property of G-Net Solutions Pvt. Ltd. or its licensors. You may not copy, modify, or distribute our content without permission.
           </p>
         </section>
       </FadeInWhenVisible>
@@ -107,8 +107,8 @@ export default function TermsOfUsePage() {
           <p>
             For questions or concerns regarding these terms, please contact us:
           </p>
-          <p className="mt-3 font-medium">📧 contact@instanttech2you.com.au</p>
-          <p className="font-medium">📍 Instant Tech 2 You, Perth, WA</p>
+          <p className="mt-3 font-medium">📧 contact@gnetsol.com</p>
+          <p className="font-medium">📍 G-Net Solutions Private Limited, Bengaluru, KA, India</p>
         </section>
       </FadeInWhenVisible>
     </article>

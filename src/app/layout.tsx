@@ -139,7 +139,7 @@ function Footer() {
       <div className="border-t border-[color:var(--foreground)]/10 py-4 px-6">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-xs text-[var(--foreground)]/80 dark:text-gray-400">
           <div className="mb-2 sm:mb-0">
-            © {new Date().getFullYear()} Instant Tech 2 You. All rights reserved.
+            © {new Date().getFullYear()} G-Net Solutions Privated Limited. All rights reserved.
           </div>
           <div className="flex gap-4">
             <Link href="/privacy-policy" className="hover:text-blue-500 hover:underline">

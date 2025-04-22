@@ -117,7 +117,7 @@ export default function HealthcarePage() {
       {/* Footer */}
       <FadeInWhenVisible delay={0.4}>
         <footer className="text-center text-sm text-gray-500 mt-16">
-          ✅ Trusted by hospitals, clinics, and diagnostic labs across Australia.
+          ✅ Trusted by hospitals, clinics, and diagnostic labs across India.
         </footer>
       </FadeInWhenVisible>
     </article>

@@ -10,10 +10,10 @@ export default function ITConsultingPage() {
     <>
       <ExitPopup />
 
-      <section className="bg-white text-gray-900 px-6 md:px-20 py-16 font-sans">
+      <section className="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 px-6 md:px-20 py-16 font-sans">
         {/* Headline */}
         <div className="text-center max-w-4xl mx-auto mb-10 min-h-[6rem]">
-          <h1 className="text-4xl md:text-5xl font-extrabold text-black font-mono tracking-tight mb-4 leading-tight">
+          <h1 className="text-4xl md:text-5xl font-extrabold text-black dark:text-white font-mono tracking-tight mb-4 leading-tight">
             <Typewriter
               words={[
                 "Strategic IT Consulting for Modern Businesses",
@@ -26,7 +26,7 @@ export default function ITConsultingPage() {
             />
             <span className="blinking-cursor">█</span>
           </h1>
-          <p className="text-lg md:text-xl font-medium text-gray-700 mt-2">
+          <p className="text-lg md:text-xl font-medium text-gray-700 dark:text-gray-300 mt-2">
             Empower your organization with tailored IT strategies, infrastructure planning, and technical execution.
           </p>
         </div>
@@ -43,10 +43,12 @@ export default function ITConsultingPage() {
         </div>
 
         {/* Hook */}
-        <div className="text-center text-xl text-gray-800 font-semibold max-w-3xl mx-auto leading-relaxed mb-12">
+        <div className="text-center text-xl text-gray-800 dark:text-gray-300 font-semibold max-w-3xl mx-auto leading-relaxed mb-12">
           Whether you&apos;re a startup or scaling enterprise —
           <br />
-          <span className="text-blue-800">our experts bridge your business goals with the right tech stack.</span>
+          <span className="text-blue-800 dark:text-blue-300">
+            our experts bridge your business goals with the right tech stack.
+          </span>
         </div>
 
         {/* Services */}
@@ -71,16 +73,16 @@ export default function ITConsultingPage() {
           ].map((item, index) => (
             <div
               key={index}
-              className="bg-blue-50 p-6 rounded-xl shadow-md border border-blue-100 text-left"
+              className="bg-blue-50 dark:bg-gray-800 p-6 rounded-xl shadow-md border border-blue-100 dark:border-gray-700 text-left"
             >
-              <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
-              <p className="text-gray-700 leading-relaxed text-base font-medium">{item.desc}</p>
+              <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">{item.title}</h3>
+              <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-base font-medium">{item.desc}</p>
             </div>
           ))}
         </div>
 
         {/* CTA */}
-        <div className="bg-blue-800 text-white text-center py-12 px-8 rounded-2xl max-w-3xl mx-auto shadow-xl space-y-6">
+        <div className="bg-blue-800 dark:bg-blue-700 text-white text-center py-12 px-8 rounded-2xl max-w-3xl mx-auto shadow-xl space-y-6">
           <h2 className="text-3xl font-extrabold">Let’s Map Your Tech Roadmap</h2>
           <p className="text-lg font-medium">
             Book a free consultation to discuss your goals and how we can help you execute a future-proof IT strategy.
@@ -94,7 +96,7 @@ export default function ITConsultingPage() {
         </div>
 
         {/* Reassurance */}
-        <p className="text-center text-sm text-gray-500 mt-6">
+        <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-6">
           ✅ Proven results. Vendor-agnostic advice. 100% tailored to your business.
         </p>
       </section>

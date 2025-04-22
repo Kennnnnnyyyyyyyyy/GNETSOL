@@ -42,7 +42,7 @@ export default function CareersPage() {
       <FadeInWhenVisible delay={0.1}>
         <div className="max-w-4xl mx-auto mb-16">
           <Image
-            src="/careers/teamwork.png"
+            src="/assets/teamwork.png"
             alt="Teamwork and Innovation"
             width={900}
             height={600}

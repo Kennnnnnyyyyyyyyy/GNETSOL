@@ -9,13 +9,13 @@ export default function CybersecurityPage() {
     <>
       <ExitPopup />
 
-      <section className="bg-white text-gray-900 px-6 md:px-20 py-16 font-sans">
+      <section className="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 px-6 md:px-20 py-16 font-sans">
         {/* Headline */}
         <div className="text-center max-w-4xl mx-auto mb-10 min-h-[6rem]">
-          <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-black font-mono tracking-tight mb-4">
+          <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-black dark:text-white font-mono tracking-tight mb-4">
             Elite Cybersecurity Services by the India&apos;s Top Ethical Hacker
           </h1>
-          <p className="text-lg md:text-xl font-medium text-gray-700 mt-2">
+          <p className="text-lg md:text-xl font-medium text-gray-700 dark:text-gray-300 mt-2">
             Defense beyond firewalls — experience ethical hacking, advanced threat intelligence,
             and 360-degree digital protection.
           </p>
@@ -33,10 +33,12 @@ export default function CybersecurityPage() {
         </div>
 
         {/* Hook */}
-        <div className="text-center text-xl text-gray-800 font-semibold max-w-3xl mx-auto leading-relaxed mb-12">
+        <div className="text-center text-xl text-gray-800 dark:text-gray-300 font-semibold max-w-3xl mx-auto leading-relaxed mb-12">
           From military-grade encryption to ethical hacking assessments —
           <br />
-          <span className="text-red-800">we don&apos;t just defend, we outsmart the attackers.</span>
+          <span className="text-red-800 dark:text-red-400">
+            we don&apos;t just defend, we outsmart the attackers.
+          </span>
         </div>
 
         {/* Features */}
@@ -77,30 +79,32 @@ export default function CybersecurityPage() {
           ].map((item, i) => (
             <div
               key={i}
-              className="bg-red-50 p-6 rounded-xl shadow-md border border-red-100 text-left"
+              className="bg-red-50 dark:bg-gray-800 p-6 rounded-xl shadow-md border border-red-100 dark:border-red-400 text-left"
             >
-              <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
-              <p className="text-gray-700 leading-relaxed text-base font-medium">{item.desc}</p>
+              <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">{item.title}</h3>
+              <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-base font-medium">
+                {item.desc}
+              </p>
             </div>
           ))}
         </div>
 
         {/* CTA */}
-        <div className="bg-red-900 text-white text-center py-12 px-8 rounded-2xl max-w-3xl mx-auto shadow-xl space-y-6">
+        <div className="bg-red-900 dark:bg-red-800 text-white text-center py-12 px-8 rounded-2xl max-w-3xl mx-auto shadow-xl space-y-6">
           <h2 className="text-3xl font-extrabold">Your Digital Fortress Starts Here</h2>
           <p className="text-lg font-medium">
             Book a live demo or request a vulnerability assessment — personally led by a top ethical hacker.
           </p>
           <Link
-  href="/contact"
-  className="inline-block bg-blue-700 text-white font-bold px-8 py-3 rounded-full hover:bg-blue-800 transition-all text-lg shadow-md"
->
-  Book a Cybersecurity Audit
-</Link>
+            href="/contact"
+            className="inline-block bg-blue-700 hover:bg-blue-800 text-white font-bold px-8 py-3 rounded-full transition-all text-lg shadow-md"
+          >
+            Book a Cybersecurity Audit
+          </Link>
         </div>
 
         {/* Reassurance */}
-        <p className="text-center text-sm text-gray-500 mt-6">
+        <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-6">
           ✅ Certified Ethical Hacker | CEH | OSCP | CISSP | Zero-Day Research | 24/7 Cyber Defense
         </p>
       </section>

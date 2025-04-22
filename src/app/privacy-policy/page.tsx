@@ -110,8 +110,8 @@ export default function PrivacyPolicyPage() {
           <p>
             If you have any questions or concerns about this policy, feel free to contact us at:
           </p>
-          <p className="mt-3 font-medium">📧 contact@instanttech2you.com.au</p>
-          <p className="font-medium">📍 Instant Tech 2 You, Perth, WA</p>
+          <p className="mt-3 font-medium">📧 contact@gnetsol.com</p>
+          <p className="font-medium">📍 G-Net Solutions Private Limited, Bengaluru, KA, India</p>
         </section>
       </FadeInWhenVisible>
     </article>

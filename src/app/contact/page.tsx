@@ -50,10 +50,10 @@ export default function ContactPage() {
   };
 
   return (
-    <section className="bg-white text-gray-800 py-20 px-6 md:px-20 font-sans">
+    <section className="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100 py-20 px-6 md:px-20 font-sans">
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <h1 className="text-5xl font-bold tracking-tight mb-3">Let’s Talk</h1>
-        <p className="text-gray-500 text-lg">
+        <h1 className="text-5xl font-bold tracking-tight mb-3 dark:text-white">Let’s Talk</h1>
+        <p className="text-gray-500 dark:text-gray-400 text-lg">
           Whether you’re looking for a tech partner or just curious — we’re here to help.
         </p>
       </div>
@@ -65,25 +65,25 @@ export default function ContactPage() {
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <div className="bg-white/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200">
-            <h2 className="text-xl font-semibold mb-2">Address</h2>
-            <p className="text-gray-700 leading-relaxed mb-4">
+          <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
+            <h2 className="text-xl font-semibold mb-2 dark:text-white">Address</h2>
+            <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
               No: 19, Shanthi Rd, Bheemanna Garden,<br />
               Shanti Nagar, Bengaluru, Karnataka 560027
             </p>
 
-            <h2 className="text-xl font-semibold mt-6 mb-2">Phone</h2>
-            <p className="text-blue-800 font-medium mb-2">+91 9341321212</p>
+            <h2 className="text-xl font-semibold mt-6 mb-2 dark:text-white">Phone</h2>
+            <p className="text-blue-800 dark:text-blue-300 font-medium mb-2">+91 9341321212</p>
 
-            <h2 className="text-xl font-semibold mt-6 mb-2">Email</h2>
-            <p className="text-blue-800 font-medium mb-6">contact@gnetsol.com</p>
+            <h2 className="text-xl font-semibold mt-6 mb-2 dark:text-white">Email</h2>
+            <p className="text-blue-800 dark:text-blue-300 font-medium mb-6">contact@gnetsol.com</p>
 
             <iframe
               title="Google Map"
               src="https://www.google.com/maps?q=No+19,+Shanthi+Rd,+Bheemanna+Garden,+Shanti+Nagar,+Bengaluru,+Karnataka+560027&output=embed"
               width="100%"
               height="300"
-              className="rounded-lg border"
+              className="rounded-lg border dark:border-gray-700"
               allowFullScreen
               loading="lazy"
             ></iframe>
@@ -96,12 +96,12 @@ export default function ContactPage() {
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <div className="bg-white/90 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200">
+          <div className="bg-white/90 dark:bg-gray-800/90 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
 
             {/* Calendly */}
             <div ref={calendlyRef} className="min-h-[500px] mb-10 relative">
               {!calendlyLoaded && (
-                <div className="absolute inset-0 flex items-center justify-center bg-white z-10">
+                <div className="absolute inset-0 flex items-center justify-center bg-white dark:bg-gray-900 z-10">
                   <div className="w-10 h-10 border-4 border-blue-900 border-dashed rounded-full animate-spin"></div>
                 </div>
               )}
@@ -119,9 +119,9 @@ export default function ContactPage() {
             </div>
 
             {/* Formspree Contact Form */}
-            <h2 className="text-xl font-semibold mb-4">Or Leave Us a Message</h2>
+            <h2 className="text-xl font-semibold mb-4 dark:text-white">Or Leave Us a Message</h2>
             {state.succeeded ? (
-              <div className="mb-4 text-green-700 bg-green-100 px-4 py-2 rounded text-center font-medium">
+              <div className="mb-4 text-green-700 dark:text-green-400 bg-green-100 dark:bg-green-900 px-4 py-2 rounded text-center font-medium">
                 ✅ Thanks! We’ll get back to you shortly.
               </div>
             ) : (
@@ -133,7 +133,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   placeholder="Your Name"
                   required
-                  className="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
                 <input
                   type="email"
@@ -142,7 +142,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   placeholder="Your Email"
                   required
-                  className="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
                 <ValidationError prefix="Email" field="email" errors={state.errors} />
 
@@ -150,7 +150,7 @@ export default function ContactPage() {
                   name="queryType"
                   value={form.queryType}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                 >
                   <option>General Inquiry</option>
                   <option>Technical Support</option>
@@ -168,7 +168,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   placeholder={`Type your ${form.queryType.toLowerCase()}...`}
                   required
-                  className="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                 ></textarea>
                 <ValidationError prefix="Message" field="message" errors={state.errors} />
 
@@ -186,7 +186,7 @@ export default function ContactPage() {
               </form>
             )}
 
-            <p className="text-sm text-center text-gray-500 mt-6">
+            <p className="text-sm text-center text-gray-500 dark:text-gray-400 mt-6">
               We respect your privacy. Your details are safe with us. 🔒
             </p>
           </div>
@@ -194,8 +194,8 @@ export default function ContactPage() {
       </div>
 
       {/* Footer */}
-      <div className="mt-24 text-center text-sm text-gray-400">
-        &copy; {new Date().getFullYear()} Instant Tech 2 You. All rights reserved.
+      <div className="mt-24 text-center text-sm text-gray-400 dark:text-gray-500">
+        &copy; {new Date().getFullYear()} G-Net Solutions Private Limited. All rights reserved.
       </div>
     </section>
   );
