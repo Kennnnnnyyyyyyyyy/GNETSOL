@@ -68,7 +68,7 @@ export default function ContactPage() {
           <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
             <h2 className="text-xl font-semibold mb-2 dark:text-white">Address</h2>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-              No: 19, Shanthi Rd, Bheemanna Garden,<br />
+              Ground Floor, No: 19, Shanti Road,<br />
               Shanti Nagar, Bengaluru, Karnataka 560027
             </p>
 
