@@ -6,6 +6,7 @@ import Link from "next/link";
 import { PageWrapper } from "./components/PageWrapper";
 import Navbar from "./components/Navbar";
 import KoalaMateWidget from "./components/KoalaMateWidget"; // ✅ KoalaMate imported
+import CustomCursor from "./components/CustomCursor";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -45,6 +46,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         style={{ backgroundColor: "var(--background)", color: "var(--foreground)" }}
       >
+        <CustomCursor />
         <Navbar />
         <PageWrapper>{children}</PageWrapper>
         <Footer />

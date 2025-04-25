@@ -73,7 +73,7 @@ export default function ContactPage() {
             </p>
 
             <h2 className="text-xl font-semibold mt-6 mb-2 dark:text-white">Phone</h2>
-            <p className="text-blue-800 dark:text-blue-300 font-medium mb-2">+91 9341321212</p>
+            <p className="text-blue-800 dark:text-blue-300 font-medium mb-2">+91 7678625946</p>
 
             <h2 className="text-xl font-semibold mt-6 mb-2 dark:text-white">Email</h2>
             <p className="text-blue-800 dark:text-blue-300 font-medium mb-6">contact@gnetsol.com</p>
