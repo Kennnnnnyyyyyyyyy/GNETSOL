@@ -6,7 +6,7 @@ import ReactMarkdown from "react-markdown";
 export default function KoalaMateWidget() {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { from: "bot", text: "G’day mate! I’m KoalaMate 🐨 — how can I help ya today?" },
+    { from: "bot", text: "Namaste! I am TechMitra 🇮🇳🤖 — how can I help ya today?" },
   ]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
@@ -85,7 +85,7 @@ export default function KoalaMateWidget() {
         >
           {/* Header */}
           <div className="bg-blue-600 text-white px-4 py-3 rounded-t-xl font-semibold text-sm flex justify-between items-center">
-            KoalaMate 🐨
+            TechMitra 🇮🇳🤖
             <button
               onClick={() => setOpen(false)}
               className="text-white font-bold text-lg"
@@ -130,7 +130,7 @@ export default function KoalaMateWidget() {
               </div>
             ))}
             {loading && (
-              <div className="text-gray-400 italic text-xs">KoalaMate is thinking…</div>
+              <div className="text-gray-400 italic text-xs">TechMitra is thinking…</div>
             )}
           </div>
 

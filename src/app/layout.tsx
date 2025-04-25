@@ -5,7 +5,7 @@ import Link from "next/link";
 
 import { PageWrapper } from "./components/PageWrapper";
 import Navbar from "./components/Navbar";
-import KoalaMateWidget from "./components/KoalaMateWidget"; // ✅ KoalaMate imported
+import KoalaMateWidget from "./components/TechMitraWidget"; // ✅ KoalaMate imported
 import CustomCursor from "./components/CustomCursor";
 
 const geistSans = Geist({
