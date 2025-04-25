@@ -28,6 +28,13 @@ const services = [
     href: "/services/cloud-integration",
   },
   {
+    src: "/assets/fraud-help.png",
+    alt: "Digital Fraud Response",
+    title: "Digital Fraud Response",
+    description: "We help victims of online scams, payment fraud, and unauthorized access recover control, secure systems, and prevent further loss.",
+    href: "/services/digital-safety",
+  },
+  {
     src: "/assets/security-icon.png",
     alt: "Cybersecurity",
     title: "Cybersecurity",

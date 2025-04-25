@@ -26,6 +26,14 @@ const features = [
     link: "/services/web-mobile-development",
   },
   {
+    src: "/assets/fraud-help.png",
+    alt: "Digital Fraud Response",
+    title: "Digital Fraud Response",
+    description: "We help victims of online scams, payment fraud, and unauthorized access recover control, secure systems, and prevent further loss.",
+    link: "/services/digital-safety",
+  }
+,  
+  {
     src: "/assets/digital_marketing.png",
     alt: "Digital Marketing",
     title: "Digital Marketing",

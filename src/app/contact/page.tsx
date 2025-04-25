@@ -18,6 +18,7 @@ export default function ContactPage() {
 
   const [state, handleSubmit] = useForm("xyzeqypn");
 
+  // Calendly fallback logic
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -28,20 +29,17 @@ export default function ContactPage() {
       { threshold: 0.2 }
     );
 
-    if (calendlyRef.current) {
-      observer.observe(calendlyRef.current);
-    }
+    if (calendlyRef.current) observer.observe(calendlyRef.current);
+
+    const timeout = setTimeout(() => setShowCalendly(true), 7000); // fallback load
 
     return () => {
-      if (calendlyRef.current) {
-        observer.unobserve(calendlyRef.current);
-      }
+      observer.disconnect();
+      clearTimeout(timeout);
     };
   }, []);
 
-  const handleCalendlyLoad = () => {
-    setCalendlyLoaded(true);
-  };
+  const handleCalendlyLoad = () => setCalendlyLoaded(true);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -60,27 +58,33 @@ export default function ContactPage() {
 
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-start">
         {/* LEFT PANEL — Address + Map */}
-        <motion.div
-          initial={{ opacity: 0, x: -30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-            <h2 className="text-xl font-semibold mb-2 dark:text-white">Address</h2>
-            <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-              Ground Floor, No: 19, Shanti Road,<br />
-              Shanti Nagar, Bengaluru, Karnataka 560027
-            </p>
+        <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
+          <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 space-y-8">
+            <div>
+              <h2 className="text-xl font-semibold dark:text-white mb-2">Head Office</h2>
+              <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
+                Ground Floor, No: 19, Shanti Road, <br />
+                Shanti Nagar, Bengaluru, Karnataka 560027
+              </p>
+            </div>
+            <div>
+              <h2 className="text-xl font-semibold dark:text-white mb-2">Technology Office</h2>
+              <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
+                F 478, Sector 63, Noida, <br />
+                Delhi NCR, Uttar Pradesh 201301
+              </p>
+            </div>
+            <div>
+              <h2 className="text-xl font-semibold dark:text-white mb-2">Phone</h2>
+              <p className="text-blue-800 dark:text-blue-300 font-medium mb-2">+91 7678625946</p>
 
-            <h2 className="text-xl font-semibold mt-6 mb-2 dark:text-white">Phone</h2>
-            <p className="text-blue-800 dark:text-blue-300 font-medium mb-2">+91 7678625946</p>
-
-            <h2 className="text-xl font-semibold mt-6 mb-2 dark:text-white">Email</h2>
-            <p className="text-blue-800 dark:text-blue-300 font-medium mb-6">contact@gnetsol.com</p>
+              <h2 className="text-xl font-semibold mt-4 mb-2 dark:text-white">Email</h2>
+              <p className="text-blue-800 dark:text-blue-300 font-medium">contact@gnetsol.com</p>
+            </div>
 
             <iframe
               title="Google Map"
-              src="https://www.google.com/maps?q=No+19,+Shanthi+Rd,+Bheemanna+Garden,+Shanti+Nagar,+Bengaluru,+Karnataka+560027&output=embed"
+              src="https://www.google.com/maps?q=No+19,+Shanthi+Rd,+Shanti+Nagar,+Bengaluru,+Karnataka+560027&output=embed"
               width="100%"
               height="300"
               className="rounded-lg border dark:border-gray-700"
@@ -91,14 +95,8 @@ export default function ContactPage() {
         </motion.div>
 
         {/* RIGHT PANEL — Calendly + Form */}
-        <motion.div
-          initial={{ opacity: 0, x: 30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6 }}
-        >
+        <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
           <div className="bg-white/90 dark:bg-gray-800/90 backdrop-blur-md p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-
-            {/* Calendly */}
             <div ref={calendlyRef} className="min-h-[500px] mb-10 relative">
               {!calendlyLoaded && (
                 <div className="absolute inset-0 flex items-center justify-center bg-white dark:bg-gray-900 z-10">
@@ -118,7 +116,6 @@ export default function ContactPage() {
               )}
             </div>
 
-            {/* Formspree Contact Form */}
             <h2 className="text-xl font-semibold mb-4 dark:text-white">Or Leave Us a Message</h2>
             {state.succeeded ? (
               <div className="mb-4 text-green-700 dark:text-green-400 bg-green-100 dark:bg-green-900 px-4 py-2 rounded text-center font-medium">
@@ -161,7 +158,6 @@ export default function ContactPage() {
                 </select>
 
                 <textarea
-                  id="message"
                   name="message"
                   rows={5}
                   value={form.message}

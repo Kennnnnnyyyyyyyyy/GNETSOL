@@ -1,9 +1,15 @@
-// components/CustomCursor.tsx
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export default function CustomCursor() {
   const cursorRef = useRef<HTMLDivElement>(null);
+  const [showCursor, setShowCursor] = useState(true);
+
+  useEffect(() => {
+    // Disable on touch devices
+    const isTouchDevice = !window.matchMedia("(pointer: fine)").matches;
+    setShowCursor(!isTouchDevice);
+  }, []);
 
   useEffect(() => {
     const moveCursor = (e: MouseEvent) => {
@@ -16,6 +22,8 @@ export default function CustomCursor() {
     document.addEventListener("mousemove", moveCursor);
     return () => document.removeEventListener("mousemove", moveCursor);
   }, []);
+
+  if (!showCursor) return null;
 
   return (
     <div
