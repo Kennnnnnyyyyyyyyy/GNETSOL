@@ -127,7 +127,7 @@ function Footer() {
             <li>Head Office: Ground Floor, No: 19, Shanti Road,
             Shanti Nagar, Bengaluru, Karnataka 560027</li>
             <li>
-              <a href="tel:+61402011504" className="hover:underline">
+              <a href="tel:+917678625946" className="hover:underline">
                 +91 76786 25946
               </a>
             </li>
