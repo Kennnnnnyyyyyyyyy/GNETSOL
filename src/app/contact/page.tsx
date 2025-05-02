@@ -67,13 +67,7 @@ export default function ContactPage() {
                 Shanti Nagar, Bengaluru, Karnataka 560027
               </p>
             </div>
-            <div>
-              <h2 className="text-xl font-semibold dark:text-white mb-2">Technology Office</h2>
-              <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-                F 478, Sector 63, Noida, <br />
-                Delhi NCR, Uttar Pradesh 201301
-              </p>
-            </div>
+           
             <div>
               <h2 className="text-xl font-semibold dark:text-white mb-2">Phone</h2>
               <p className="text-blue-800 dark:text-blue-300 font-medium mb-2">+91 7678625946</p>

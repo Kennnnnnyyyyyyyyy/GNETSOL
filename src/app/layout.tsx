@@ -123,7 +123,7 @@ function Footer() {
         <div>
           <h4 className="font-semibold text-base mb-3">Contact</h4>
           <ul className="space-y-2 dark:text-gray-300">
-          <li>Technology Office: F 478, Sector 63, Noida, Delhi NCR, Uttar Pradesh 201301</li>
+        
             <li>Head Office: Ground Floor, No: 19, Shanti Road,
             Shanti Nagar, Bengaluru, Karnataka 560027</li>
             <li>
